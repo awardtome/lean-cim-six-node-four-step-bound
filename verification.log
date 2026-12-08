@@ -1,0 +1,140 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'CIM24.checkedRoutes' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.checkedCuts' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.indexedChecked' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24Canonical.imCoord_at_top' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24Canonical.orderedArc_encodes' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Bridge.packSound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Mask.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIM24Mask.test_injective' depends on axioms: [propext, Quot.sound]
+'CIM24Perm.encode_mem' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24Perm.inverseTable_sound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Perm.fOf_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIM24Perm.transports_subset' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Perm.ij_injective_check' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'CIM24Perm.imCoord_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Perm.move_bit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24Perm.dst_bit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24Perm.table_bit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24Perm.ij_inj' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24Perm.ij_raw' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24Perm.chunk_test' depends on axioms: [propext, Quot.sound]
+'CIM24Perm.inverse_move' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24.member_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIM24.goodIndexed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIM24.finite_supporting_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Mask.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIM24Mask.test_injective' depends on axioms: [propext, Quot.sound]
+'CIM24.generated_bits_injective_of_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIM24.generated_bits_injective' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24.agrees_bits_to_mask' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Rank.ordered_representation' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Model.forward_rep' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Model.reverse_rep' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Model.packed_bits_iff' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Model.generated_dag_bits_iff' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Geometry.edge_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIM24.score_eq_intScore' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24Hub.max_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIM24.decode_weight_list' depends on axioms: [propext, Quot.sound]
+'CIM24.geom_edge_of_stored' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24.geom_edge_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24.geom_edge_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24.hub_index_R' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.far_index_R' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.walk_transport' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.coverageChecked' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.pathIndexChecked' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.route_representative' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24.path_witness' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.hubsChecked' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.zeroHubChecked' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.intersectionsChecked' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.transformed_common_hub' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CIM24.cim6_walk_four' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'CIM24.diameter_CIM6_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+exit=0
